@@ -5,9 +5,9 @@
 > Ranjith — DevOps Engineer | Cloud Architect | Automation Enthusiast
 ```
 
-[![LinkedIn](https://shields.io)](https://www.linkedin.com/in/ranjith-neerati-6214733a2)
-[![Portfolio](https://shields.io)](https://your-portfolio-link.com)
-[![Email](https://shields.io)](mailto:ranjithprudhvi@gmail.com)
+<a href="https://linkedin.com"><img src="https://shields.io" alt="LinkedIn"/></a>
+<a href="https://github.com"><img src="https://shields.io" alt="Portfolio"/></a>
+<a href="mailto:your.email@example.com"><img src="https://shields.io" alt="Email"/></a>
 
 </div>
 
